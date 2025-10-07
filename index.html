@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card</title>
+    <style>
+        .card{
+            width: 800px;
+            margin: auto;
+            background: white; 
+            border-radius: 16px; 
+            box-shadow: 4px 4px 12px 0px grey;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+        }
+        img{
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+        h2{
+            font-size: 1.5-2rem; 
+            font-weight: bold;
+        }
+        p{
+            font-weight: 200;
+        }
+        .info{
+            padding: 20px;
+        }
+        button{
+            background-color: blue;
+            color: white;
+            font-weight: bold;
+            padding: 10px;
+            border-radius: 8px;
+            margin: 20px;
+        }
+        button:hover{
+            background-color: rgb(79, 79, 224);
+        }
+        .section{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        @media (max-width: 640px){
+            .card{
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                width: 70vw;
+            }
+            img{
+            width: 100px;
+            height: 100px;
+            }
+            .info{
+                padding: 10px;
+            }
+            button{
+                width: 90%; 
+                display: block; 
+                margin: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="section">
+            <img src="data:image/jpeg;base64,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"
+            alt="ProfilePic">
+            <h2>Bhumi N Deshpande</h2>
+        </div>
+        <div class="info">
+        <p>I am a first year student at Scaler School of Technology.</p>
+        <button>Contact</button>
+        <button>Portfolio</button>
+        </div>
+    </div>
+    
+</body>
+</html>
